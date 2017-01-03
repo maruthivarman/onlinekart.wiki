@@ -31,7 +31,7 @@ AngularJS is a structural framework for dynamic web apps. It lets you use HTML a
 
 * AngularJS offers client-side form validation.
 * AngularJS monitors the state of the form and input fields (input, textarea, select), and lets you notify the user about the current state.
-* If a form field (fname) is empty, this function alerts a message, and returns false, to prevent the form from being submitted
+* If a form field (fname) is empty, function alerts a message, and returns false, to prevent the form from being submitted
 
 
 
