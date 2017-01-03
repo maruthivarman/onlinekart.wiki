@@ -1,9 +1,7 @@
-Welcome to the onlinekart wiki!
-#Project Description
 
-##Technologies
+#Technologies
 
-#FrontEnd:
+## FrontEnd:
 
 ## Bootstrap:
 * Bootstrap is a free front-end framework for faster and easier web development.
