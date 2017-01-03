@@ -9,9 +9,9 @@ Welcome to the onlinekart wiki!
  Hibernate framework simplifies the development of java application to interact with the database. Hibernate is an open source, lightweight, ORM (Object Relational Mapping) tool.An ORM tool simplifies the data creation, data manipulation and data access. It is a programming technique that maps the object to the data stored in the database.
 
 ##SesssionFactory:
-  The Session Factory is a factory of session and client of Connection Provider. It holds second level cache (optional) of data.
+The Session Factory is a factory of session and client of Connection Provider. It holds second level cache (optional) of data.
 ##Session:
-  The session object provides an interface between the application and data stored in the database. It is a short-lived object and wraps the JDBC connection. 
+The session object provides an interface between the application and data stored in the database. It is a short-lived object and wraps the JDBC connection. 
 ##H2 Database:
  H2 is a relational database management system written in Java. It can be embedded in Java applications or run in the client-server mode
 
