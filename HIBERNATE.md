@@ -6,7 +6,7 @@ Hibernate is a high-performance Object/Relational persistence and query service 
 
 ## Object-Relational Mapping(ORM):
 
-Hibernate is an Object-Relational Mapping(ORM) solution for JAVA and it raised as an open source persistent framework created by Gavin King in 2001. It is a powerful, high performance Object-Relational Persistence and Query service for any Java Application.
+Hibernate is an Object-Relational Mapping(ORM) solution for JAVA and it raised as an open source persistent framework. It is a powerful, high performance Object-Relational Persistence and Query service for any Java Application.
 
 ## Hibernate Advantages:
 * Hibernate takes care of mapping Java classes to database tables using XML files and without writing any line of code.
@@ -24,7 +24,7 @@ Hibernate is an Object-Relational Mapping(ORM) solution for JAVA and it raised a
 ## H2 Database:
 ![h2](https://github.com/maruthivarman/onlinekart/blob/master/ClothFrontend/src/main/webapp/WEB-INF/resources/images/console-2.png)
 
-H2 is a relational database management system written in Java. It can be embedded in Java applications or run in the client-server mode.[1] The disk footprint (size of the jar file) is about 1.5 MB.
+H2 is a relational database management system written in Java. It can be embedded in Java applications or run in the client-server mode. The disk footprint (size of the jar file) is about 1.5 MB.
 
 ## Features:
 * Very fast, open source, JDBC API
