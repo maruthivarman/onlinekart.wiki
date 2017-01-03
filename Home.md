@@ -40,7 +40,7 @@ The Spring Web model-view-controller (MVC) framework is designed around a Dispat
 *	JQuery greatly simplifies JavaScript programming.
 *	jQuery is easy to learn.
 ##Spring FrameWork:
-Spring is a lightweight framework when it comes to size and transparency. The basic version of spring framework is around 2MB.It can be thought of as a framework of frameworks because it provides support to various frameworks such as Struts, Hibernate, EJB, JSF etc. 
+* Spring is a lightweight framework when it comes to size and transparency. The basic version of spring framework is around 2MB.It can be thought of as a framework of frameworks because it provides support to various frameworks such as Struts, Hibernate, EJB, JSF etc. 
 ##Dispatcher Servlet:
 The DispatcherServlet is an actual Servlet (it inherits from the HttpServlet base class), and as such is declared in the web.xml of your web application. You need to map requests that you want the DispatcherServlet to handle, by using a URL mapping in the same web.xml file.
 
